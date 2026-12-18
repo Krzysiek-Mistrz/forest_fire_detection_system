@@ -1,0 +1,6 @@
+[submodule "forest_fire_detection_desktop_app"]
+	path = forest_fire_detection_desktop_app
+	url = git@github.com:Krzysiek-Mistrz/forest_fire_detection_desktop_app.git
+[submodule "forest_fire_detection_embedded_app"]
+	path = forest_fire_detection_embedded_app
+	url = git@github.com:Krzysiek-Mistrz/forest_fire_detection_embedded_app.git
